@@ -1,6 +1,6 @@
-# nafuu.raw — page de liens
+# nafuu.raw : site public
 
-Page « linktree » de **Nafuu**, photographe à Agen.
+Site d'une page de **Nafuu**, photographe basé près d'Agen.
 *L'esthétique du cinéma appliquée à la photo.*
 
 Site 100 % statique hébergé sur GitHub Pages : HTML, CSS, un script d'une vingtaine de lignes.
@@ -11,7 +11,8 @@ Seule exception : la mesure d'audience anonyme envoie des événements à Umami 
 
 ```
 public/                 SEUL dossier publié sur Internet
-  index.html            La page de liens
+  index.html            La page d'accueil
+  carte.html, nafuu.vcf Carte de contact (NFC, QR code)
   404.html              Page d'erreur
   robots.txt, sitemap.xml
   assets/
@@ -50,7 +51,7 @@ GitHub Actions l'exécute aussi à chaque modification et **bloque la publicatio
 | Quoi | Où |
 |---|---|
 | Textes et prix | `public/index.html`, section `<!-- Prestations -->` (prix indicatifs, « dès ») |
-| Liens WhatsApp pré-remplis | `tools/build_links.py` dans `nafuu-studio`, puis coller dans `index.html` |
+| Liens WhatsApp pré-remplis | `outils/build_links.py` dans `nafuu-studio`, puis coller dans `index.html` |
 | Photos | `public/assets/img/plans/` : `nom-1000.jpg` et `nom-2000.jpg`, format 2:1, EXIF retirés ; texte alternatif et légende dans `index.html` |
 | Couleurs, tailles | `public/assets/css/style.css`, section 1 « Variables » |
 | Image de partage | `public/assets/img/partage.jpg` (1200×630) |
